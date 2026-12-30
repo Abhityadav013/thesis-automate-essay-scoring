@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata. Cite the master's thesis separately for the study and its findings."
+type: software
+title: "Comparative Evaluation of AI-Based Models for Automated Essay Scoring: research code"
+authors:
+  - family-names: Yadav
+    given-names: Abhit
+    affiliation: Riga Technical University
+license: MIT
+abstract: "Research code for a comparison of four automated essay scoring approaches (handcrafted features with Ridge, TF-IDF with Ridge, frozen DeBERTa-v3-base embeddings with Ridge, and fine-tuned DeBERTa-v3-base) on PERSUADE 2.0, with transfer and retraining on ELLIPSE and a discourse sensitivity analysis. No datasets or model weights are included."
+keywords:
+  - automated essay scoring
+  - PERSUADE 2.0
+  - ELLIPSE
+  - DeBERTa
+  - Ridge regression
