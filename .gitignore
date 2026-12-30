@@ -1,0 +1,37 @@
+# Local inputs and generated outputs: never commit datasets, essays, identifiers, predictions,
+# embeddings, fitted vocabularies, weights, checkpoints, logs or protocol records.
+data/
+policies/
+docs/
+results/
+reports/
+figures/
+*.csv
+*.jsonl
+*.npz
+*.npy
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+*.docx
+*.pdf
+*.log
+
+# Environments and caches
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Written locally by src/run_encoder001_full.py after each run
+CONTEXT_HANDOVER.md
